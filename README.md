@@ -98,3 +98,10 @@ Each problem folder contains
 ---
 
 Consistency is the key to mastering SQL. Happy Coding! 💻
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+|  |
+| ------- |
+| [1527-patients-with-a-condition](https://github.com/ebinesh999/SQLs/tree/master/1527-patients-with-a-condition) |
+<!---LeetCode Topics End-->
